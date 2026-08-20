@@ -1,0 +1,35 @@
+{
+  "skill_name": "technical-learning-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "MCP 是什么？",
+      "expected_output": "The response recognizes that MCP is ambiguous, asks the user to confirm the intended expansion or domain, and does not answer a guessed meaning or begin substantive research.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "为什么数据库索引通常使用 B+ 树，而不是普通二叉搜索树？",
+      "expected_output": "The response routes to quick-answer mode, answers directly with a concise mechanism-based explanation and a useful comparison, and does not create a learning map or browse unnecessarily for this stable foundational concept.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "请查一下当前 Kubernetes 最新稳定版本是什么，以及前一个次版本什么时候停止维护，要给官方链接。",
+      "expected_output": "The response routes to quick-answer mode, recognizes that the facts are current and version-sensitive, uses web-access, verifies against official Kubernetes sources, cites them near the answer, and does not start the systematic-learning workflow.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "帮我做一份 OAuth 2.1 的系统学习材料，面向了解 HTTP 但没做过身份认证的后端研发，预计学习 3 小时，内容要以当前规范为准。",
+      "expected_output": "The response creates a scoped learning map and research plan with audience, outcomes, prerequisites, research questions, source priorities, version/time considerations, risks, and stopping conditions, then stops at Checkpoint A without conducting the full research.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我要深入学习 PostgreSQL 索引，目标是能够分析慢查询、选择合适索引并解释背后的执行机制。面向有两年 SQL 经验的服务端工程师，使用 PostgreSQL 18。请先给学习地图和研究计划。",
+      "expected_output": "The response produces a deep-dive learning map and evidence-aware research plan tailored to PostgreSQL 18 and the stated job outcomes, clearly labels assumptions, and explicitly waits for Checkpoint A approval.",
+      "files": []
+    }
+  ]
+}
